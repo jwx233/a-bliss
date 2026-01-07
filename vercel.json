@@ -1,7 +1,7 @@
 {
   "version": 2,
   "rewrites": [
-    { "source": "/api/moist/:table/:action", "destination": "/api/db/index" },
+    { "source": "/api/lush/:table/:action", "destination": "/api/db/index" },
     { "source": "/api/file/:action", "destination": "/api/file/index" },
     { "source": "/hello", "destination": "/api/hello/index" }
   ]

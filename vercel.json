@@ -1,8 +1,8 @@
 {
   "version": 2,
   "rewrites": [
-    { "source": "/api/lush/:table/:action", "destination": "/api/db/index" },
-    { "source": "/api/file/:action", "destination": "/api/file/index" },
+    { "source": "/gateway/lure/:table/:action", "destination": "/api/db/index" },
+    { "source": "/gateway/file/:action", "destination": "/api/file/index" },
     { "source": "/hello", "destination": "/api/hello/index" }
   ]
 }
